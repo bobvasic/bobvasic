@@ -21,6 +21,10 @@
 </p>
 
 <p>
+  <img src="assets/demo.gif" alt="raptor swarm run: frontend, backend, test and security agents working in parallel, each in its own git worktree, on the live dashboard until the swarm completes" width="900">
+</p>
+
+<p>
   <img src="https://img.shields.io/badge/AI-Agentic%20Systems-FF6B00?style=for-the-badge&labelColor=0D1117&logo=openai&logoColor=white" alt="Agentic Systems">
   <img src="https://img.shields.io/badge/Security-Architecture-FF2A2A?style=for-the-badge&labelColor=0D1117&logo=shield&logoColor=white" alt="Security Architecture">
   <img src="https://img.shields.io/badge/Web3-Solana-F97316?style=for-the-badge&labelColor=0D1117&logo=solana&logoColor=white" alt="Solana">
