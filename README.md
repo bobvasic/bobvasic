@@ -21,7 +21,7 @@
 </p>
 
 <p>
-  <img src="[assets/demo.gif](https://raw.githubusercontent.com/RaptorLabsHQ/raptorcode/main/assets/demo.gif)" alt="raptor swarm run: frontend, backend, test and security agents working in parallel, each in its own git worktree, on the live dashboard until the swarm completes" width="900">
+  <img src="https://raw.githubusercontent.com/RaptorLabsHQ/raptorcode/main/assets/demo.gif" alt="raptor swarm run: frontend, backend, test and security agents working in parallel, each in its own git worktree, on the live dashboard until the swarm completes" width="900">
 </p>
 
 <p>
