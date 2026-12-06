@@ -52,7 +52,7 @@
 </tr>
 </table>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bobvasic&theme=react-dark&bg_color=0d1117&color=ffffff&line=FF6B00&point=FF2A2A&area=false&hide_border=true" alt="GitHub contribution graph" />
+/*<img src="https://github-readme-activity-graph.vercel.app/graph?username=bobvasic&theme=react-dark&bg_color=0d1117&color=ffffff&line=FF6B00&point=FF2A2A&area=false&hide_border=true" alt="GitHub contribution graph" />*/
 
 <br><br>
 
