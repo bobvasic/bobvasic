@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 32" width="134" height="32" role="img" aria-label="X · @bobvasic">
-  <rect x="0.75" y="0.75" width="132.5" height="30.5" rx="8" fill="#161922" stroke="#2E3342" stroke-width="1"/>
-  <rect x="7" y="8" width="3" height="16" rx="1.5" fill="#8B949E"/>
-  <g transform="translate(16, 8)">
-    <g transform="scale(0.6667)"><path fill="#C2C8D4" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 30" width="120" height="30" role="img" aria-label="X · @bobvasic">
+  <rect x="0.75" y="0.75" width="118.5" height="28.5" rx="7.5" fill="#161922" stroke="#2E3342" stroke-width="1"/>
+  <rect x="6" y="7" width="3" height="16" rx="1.5" fill="#8B949E"/>
+  <g transform="translate(14, 7.5)">
+    <g transform="scale(0.625)"><path fill="#C2C8D4" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></g>
   </g>
-  <text x="39" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F5F7FA">X · @bobvasic</text>
+  <text x="35" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F5F7FA">X · @bobvasic</text>
 </svg>
