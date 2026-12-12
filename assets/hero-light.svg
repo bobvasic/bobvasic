@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 228" width="920" height="228" role="img" aria-label="Bob Vasic — Founder CTO at RaptorLabs.dev and Security Architect">
+  <defs>
+    <linearGradient id="accentBar-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8102E"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="accentH-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8102E"/>
+      <stop offset="55%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#C8102E" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="aura-light" cx="82%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#C8102E" stop-opacity="0.08"/>
+      <stop offset="65%" stop-color="#EA580C" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#C8102E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#0F172A" opacity="0.04"/>
+    </pattern>
+    <clipPath id="heroClip-light">
+      <rect x="1" y="1" width="918" height="226" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip-light)">
+    <rect x="1" y="1" width="918" height="226" rx="16" fill="#FFFFFF"/>
+    <rect x="1" y="1" width="918" height="226" fill="url(#grid-light)"/>
+    <rect x="1" y="1" width="918" height="226" fill="url(#aura-light)"/>
+    <rect x="1" y="1" width="918" height="2.5" fill="url(#accentH-light)"/>
+  </g>
+  <rect x="1" y="1" width="918" height="226" rx="16" fill="none" stroke="#D0D7DE" stroke-width="1.25"/>
+
+  <!-- Left vertical structural accent -->
+  <rect x="30" y="34" width="4" height="160" rx="2" fill="url(#accentBar-light)"/>
+
+  <!-- Status pill (snug to content width) -->
+  <rect x="50" y="32" width="332" height="26" rx="13" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <circle cx="65" cy="45" r="3.5" fill="#16A34A"/>
+  <text x="77" y="48.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0" fill="#374151">DUBLIN, IE  ·  FOUNDER &amp; CTO  ·  RAPTORLABS</text>
+
+  <!-- Main identity -->
+  <text x="50" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.1" fill="#111827">Bob Vasic</text>
+  <text x="50" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#C8102E">Security Architect  <tspan fill="#57606A">·</tspan>  <tspan fill="#374151">AI-Native Systems</tspan>  <tspan fill="#57606A">·</tspan>  <tspan fill="#374151">Founder-Operator</tspan></text>
+
+  <!-- Two-line executive positioning -->
+  <text x="50" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#57606A">Building high-trust platforms where autonomous AI, adversarial security,</text>
+  <text x="50" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#57606A">onchain forensics, and production engineering execution align.</text>
+
+  <!-- Right architectural security crest -->
+  <g transform="translate(790, 98)">
+    <circle cx="0" cy="0" r="66" fill="none" stroke="#D0D7DE" stroke-width="1" stroke-dasharray="4 5"/>
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#C8102E" stroke-opacity="0.35" stroke-width="1"/>
+    <path d="M 0 -46 L 40 -30 V 2 C 40 28 22 46 0 56 C -22 46 -40 28 -40 2 V -30 Z" fill="#F8FAFC" stroke="#C8102E" stroke-width="1.8"/>
+    <path d="M 0 -36 L 30 -23 V 1 C 30 21 16 35 0 43 C -16 35 -30 21 -30 1 V -23 Z" fill="none" stroke="#D0D7DE" stroke-width="1"/>
+    <path d="M -12 -8 L -21 1 L -12 10 M 12 -8 L 21 1 L 12 10" fill="none" stroke="#1F2937" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 4 -12 L -4 14" fill="none" stroke="#C8102E" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="-52" cy="0" r="3" fill="#C8102E"/>
+    <circle cx="52" cy="0" r="3" fill="#EA580C"/>
+    <circle cx="0" cy="-66" r="2.5" fill="#57606A"/>
+  </g>
+  <text x="790" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#57606A">SEC // AI // SOLANA</text>
+</svg>

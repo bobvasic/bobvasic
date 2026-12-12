@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 230" width="920" height="230" role="img" aria-label="Core engineering domains and flagship projects">
+
+  <g>
+    <rect x="1" y="1" width="452" height="108" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+    <rect x="19" y="19" width="36" height="36" rx="9" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+    <g transform="translate(27, 27)" fill="none" stroke="#C8102E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="6" cy="6" r="2"/><circle cx="14" cy="6" r="2"/><circle cx="10" cy="14" r="2"/><path d="M7.5 7.5L9.2 12.2M12.5 7.5L10.8 12.2M8 6h4"/>
+    </g>
+    <text x="69" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#111827">AI-Native &amp; Agentic Systems</text>
+    <text x="69" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#374151">Autonomous workflows, isolated git worktrees &amp; CLI tools</text>
+    <rect x="69" y="69" width="84" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="111.0" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">RaptorCode</text><rect x="160" y="69" width="108" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="214.0" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">Swiftelligence</text><rect x="275" y="69" width="88" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="319.0" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">MCP Servers</text>
+  </g>
+
+  <g>
+    <rect x="467" y="1" width="452" height="108" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+    <rect x="485" y="19" width="36" height="36" rx="9" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+    <g transform="translate(493, 27)" fill="none" stroke="#C8102E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 2L17 5v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V5l7-3z"/><path d="M7.5 10.5l2 2 3.5-4"/>
+    </g>
+    <text x="535" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#111827">Security Architecture &amp; OSINT</text>
+    <text x="535" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#374151">Zero Trust defense, threat modeling &amp; RF assessments</text>
+    <rect x="535" y="69" width="90" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="580.0" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">WiFiStriker</text><rect x="632" y="69" width="102" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="683.0" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">CyberLink Sec</text><rect x="741" y="69" width="76" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="779.0" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">(ISC)² CC</text><rect x="824" y="69" width="40" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="844.0" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">CEH</text>
+  </g>
+
+  <g>
+    <rect x="1" y="120" width="452" height="108" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+    <rect x="19" y="138" width="36" height="36" rx="9" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+    <g transform="translate(27, 146)" fill="none" stroke="#C8102E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="2 12 6 12 8.5 5 11.5 15 14 10 18 10"/>
+    </g>
+    <text x="69" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#111827">Solana &amp; Onchain Forensics</text>
+    <text x="69" y="173" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#374151">Launch-block intelligence, ops firewalls &amp; token infra</text>
+    <rect x="69" y="188" width="64" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="101.0" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">Solmint</text><rect x="140" y="188" width="68" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="174.0" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">RugHawk</text><rect x="215" y="188" width="64" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="247.0" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">Praetor</text>
+  </g>
+
+  <g>
+    <rect x="467" y="120" width="452" height="108" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.2"/>
+    <rect x="485" y="138" width="36" height="36" rx="9" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+    <g transform="translate(493, 146)" fill="none" stroke="#C8102E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="14" height="5" rx="1.5"/><rect x="3" y="12" width="14" height="5" rx="1.5"/><circle cx="6" cy="5.5" r="0.8" fill="currentColor"/><circle cx="6" cy="14.5" r="0.8" fill="currentColor"/>
+    </g>
+    <text x="535" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#111827">Production Cloud Platforms</text>
+    <text x="535" y="173" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#374151">Full-stack Rust &amp; TypeScript apps, edge workers &amp; SaaS</text>
+    <rect x="535" y="188" width="84" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="577.0" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">RaptorLabs</text><rect x="626" y="188" width="66" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="659.0" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">TypeMic</text><rect x="699" y="188" width="84" height="23" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="0.9"/><text x="741.0" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#334155">Vectorizer</text>
+  </g>
+</svg>
